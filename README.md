@@ -6,10 +6,10 @@ Circle Back turns an export of your work calendar into a story-style recap of ho
 
 It runs entirely in your browser. Your calendar file is never uploaded, stored or sent anywhere.
 
-👉 **Try it:** `https://<your-username>.github.io/circle-back/`
+**Try it:** `https://noa-kim.github.io/circle-back/`
 (Click **Try it with sample data** to explore with a made-up calendar before using your own.)
 
-![Circle Back recap made with sample data](docs/screenshot.png)
+[Circle Back recap made with sample data](docs/screenshot.png)
 
 ---
 

@@ -1,0 +1,14 @@
+# Never commit real calendar data
+*.csv
+*.tsv
+*.ics
+*.ical
+*.ifb
+*.vcs
+*.xlsx
+*.xls
+*.zip
+
+# OS clutter
+.DS_Store
+Thumbs.db
